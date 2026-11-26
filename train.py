@@ -209,14 +209,6 @@ for name, model in models.items():
 
     trained_models[name] = pipeline
 
-    # Save individual trained model
-    filename = name.lower().replace(" ", "_")
-
-    joblib.dump(
-        pipeline,
-        MODELS_DIR / f"{filename}.pkl"
-    )
-
 # =====================================
 # 8. MODEL COMPARISON
 # =====================================

@@ -1,0 +1,17 @@
+{
+    "Accuracy": 0.94465,
+    "Fail Precision": 0.7552941176470588,
+    "Fail Recall": 0.5477815699658704,
+    "Fail F1 Score": 0.6350148367952523,
+    "Confusion Matrix": [
+        [
+            963,
+            795
+        ],
+        [
+            312,
+            17930
+        ]
+    ],
+    "Pass Threshold": 60
+}

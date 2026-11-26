@@ -1,0 +1,11 @@
+{
+    "Best Model": "Gradient Boosting",
+    "Total Records": 100000,
+    "Training Records": 70000,
+    "Validation Records": 10000,
+    "Testing Records": 20000,
+    "MAE": 3.210144110411397,
+    "MSE": 16.24555363403152,
+    "RMSE": 4.030577332595359,
+    "R2 Score": 0.8022928088410123
+}

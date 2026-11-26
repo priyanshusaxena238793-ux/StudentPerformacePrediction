@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Keep only the model artifact required by the app.
+models/*.pkl
+!models/best_model.pkl
